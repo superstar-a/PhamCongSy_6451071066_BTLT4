@@ -6,7 +6,7 @@ const MyApp({super.key});
 
 @override
 Widget build (BuildContext context){
-  return ChangeNotifier(
+  return ChangeNotifierProvider(
     create: (_) => RegisterViewModel (),
   );
 }

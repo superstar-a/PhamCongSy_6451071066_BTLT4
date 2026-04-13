@@ -92,6 +92,7 @@ class _PersonalInfoViewState extends State<PersonalInfoView> {
                   max: 30,
                   divisions: 29,
                   label: vm.incomeLevelLabel,
+                  
                   onChanged: vm.setIncome,
                 ),
               ),

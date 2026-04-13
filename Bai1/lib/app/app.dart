@@ -11,12 +11,6 @@ class App extends StatelessWidget {
     return ChangeNotifierProvider(
       create: (_) => RegisterViewModel(),
       child: MaterialApp(
-        title: 'Bài 1 - Đăng ký',
-        debugShowCheckedModeBanner: false,
-        theme: ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
-          useMaterial3: true,
-        ),
         home: const RegisterView(),
       ),
     );
